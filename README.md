@@ -1,7 +1,7 @@
 # 🤖 Wordle AI Bot 
 
 A smart, automated Wordle solver built with **React**, **TypeScript**, and **Tailwind CSS v4**. This bot interacts with the [Votee Wordle API](https://wordle.votee.dev:8000/docs) to play Wordle entirely on its own using a deterministic algorithmic strategy.
-
+The public link for using: https://votee-ai-wordle-solver.vercel.app
 ![Wordle AI Bot Game Interface Showcase](public/preview.png)
 
 ## ✨ Features
